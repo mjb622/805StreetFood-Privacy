@@ -4,606 +4,354 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>805StreetFoods Privacy Policy</title>
-    <meta name="description" content="Privacy Policy for the 805StreetFoods mobile application and related services.">
+    <meta name="description" content="Privacy Policy for the 805StreetFoods app for iPhone and Android, the website and related services.">
     <link rel="icon" type="image/png" href="https://805streetfoods.com/logo.png">
-
-    <!-- Phosphor Icons -->
-    <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
         :root {
-            --brand-orange: #ff6600;
-            --brand-coral: #ff5a6c;
             --brand-hot-pink: #ff0080;
-            --glass-bg: rgba(255, 255, 255, 0.08);
-            --glass-bg-strong: rgba(255, 255, 255, 0.12);
-            --glass-border: rgba(255, 255, 255, 0.15);
+            --brand-coral: #ff5a6c;
+            --brand-orange: #ff6600;
+            --aurora-bg: #0d0d0d;
+            --mesh-gradient:
+                radial-gradient(ellipse 150% 100% at 50% 0%, rgba(255, 0, 128, 0.25) 0%, transparent 70%),
+                radial-gradient(ellipse 120% 80% at 85% 20%, rgba(255, 90, 108, 0.2) 0%, transparent 60%),
+                radial-gradient(ellipse 100% 80% at 15% 25%, rgba(255, 102, 0, 0.18) 0%, transparent 60%),
+                radial-gradient(ellipse 130% 100% at 75% 100%, rgba(255, 0, 128, 0.12) 0%, transparent 70%),
+                radial-gradient(ellipse 110% 90% at 25% 90%, rgba(255, 102, 0, 0.12) 0%, transparent 65%);
             --text-primary: rgba(255, 255, 255, 0.95);
-            --text-secondary: rgba(255, 255, 255, 0.75);
-            --text-muted: rgba(255, 255, 255, 0.5);
+            --text-secondary: rgba(255, 255, 255, 0.8);
+            --text-muted: rgba(255, 255, 255, 0.6);
+            --font-display: 'Space Grotesk', -apple-system, sans-serif;
+            --font-body: 'Sora', -apple-system, sans-serif;
+            --glass-shadow:
+                0 2px 8px rgba(0, 0, 0, 0.12),
+                0 8px 24px rgba(0, 0, 0, 0.08),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2),
+                inset 0 -1px 0 rgba(255, 255, 255, 0.05);
         }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; overflow-x: hidden; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
-            min-height: 100vh;
+            font-family: var(--font-body);
+            line-height: 1.7;
             color: var(--text-primary);
-            line-height: 1.6;
-            background: linear-gradient(135deg,
-                #0a0a0f 0%,
-                #1a1a2e 25%,
-                #16213e 50%,
-                #1a1a2e 75%,
-                #0a0a0f 100%
-            );
-            background-attachment: fixed;
+            background: var(--aurora-bg);
+            min-height: 100vh;
+            overflow-x: hidden;
         }
-
         body::before {
             content: '';
             position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background:
-                radial-gradient(ellipse at 20% 20%, rgba(255, 0, 128, 0.15) 0%, transparent 50%),
-                radial-gradient(ellipse at 80% 80%, rgba(255, 102, 0, 0.1) 0%, transparent 50%),
-                radial-gradient(ellipse at 50% 50%, rgba(255, 90, 108, 0.08) 0%, transparent 60%);
-            pointer-events: none;
+            inset: 0;
+            background: var(--mesh-gradient);
             z-index: -1;
+            pointer-events: none;
         }
+        a { color: var(--brand-coral); text-decoration: none; }
+        a:hover { text-decoration: underline; }
 
-        .back-link {
-            text-align: center;
-            padding: 20px;
-        }
-
-        .back-link a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            font-size: 0.95rem;
-            display: inline-flex;
+        /* Navigation (same as 805streetfoods.com) */
+        .navbar { position: sticky; top: 0; z-index: 100; padding: 1rem 1.5rem; display: flex; justify-content: center; }
+        .navbar-inner {
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.08) 100%);
+            backdrop-filter: blur(24px) saturate(180%);
+            -webkit-backdrop-filter: blur(24px) saturate(180%);
+            border-radius: 9999px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 0.75rem 1.5rem;
+            display: flex;
             align-items: center;
-            gap: 8px;
-            transition: color 0.2s;
+            gap: 2rem;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08), 0 8px 32px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+        }
+        .nav-brand { display: flex; align-items: center; gap: 0.75rem; color: var(--text-primary); font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; }
+        .nav-brand:hover { text-decoration: none; }
+        .nav-logo { width: 42px; height: 42px; border-radius: 16px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); }
+        .nav-links { display: flex; align-items: center; gap: 0.5rem; }
+        .nav-links a { color: var(--text-secondary); font-weight: 500; font-size: 0.95rem; padding: 0.5rem 1rem; border-radius: 9999px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--text-primary); background: rgba(255, 255, 255, 0.1); text-decoration: none; }
+        .nav-links a.btn-primary { color: #fff; }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--brand-orange) 0%, var(--brand-coral) 50%, var(--brand-hot-pink) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 2px 8px rgba(255, 102, 0, 0.4), 0 8px 24px rgba(255, 0, 128, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+            font-weight: 600;
         }
 
-        .back-link a:hover {
-            color: var(--brand-coral);
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 0 auto 60px;
-            padding: 40px;
-            background: var(--glass-bg);
-            backdrop-filter: blur(20px) saturate(180%);
-            -webkit-backdrop-filter: blur(20px) saturate(180%);
-            border-radius: 24px;
-            border: 1px solid var(--glass-border);
-            box-shadow:
-                0 20px 60px rgba(0, 0, 0, 0.4),
-                inset 0 1px 0 rgba(255, 255, 255, 0.1);
-        }
-
-        @media (max-width: 768px) {
-            .container {
-                margin: 0 16px 40px;
-                padding: 24px;
-                border-radius: 20px;
-            }
-        }
-
-        .logo {
-            width: 100px;
-            height: 100px;
-            margin: 0 auto 20px;
-            border-radius: 22px;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
-            display: block;
-        }
-
-        .logo-link {
-            display: block;
-            cursor: pointer;
-        }
-
-        h1 {
-            font-size: 2.2rem;
+        /* Page */
+        main { max-width: 860px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+        .page-header { text-align: center; margin-bottom: 2.5rem; }
+        .page-header h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.4rem, 7vw, 3.6rem);
             font-weight: 700;
-            text-align: center;
-            margin-bottom: 8px;
-            background: linear-gradient(135deg, var(--brand-orange), var(--brand-coral), var(--brand-hot-pink));
+            letter-spacing: -0.02em;
+            background: linear-gradient(135deg, #fff 0%, rgba(255, 255, 255, 0.7) 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
         }
-
-        .last-updated {
-            text-align: center;
-            color: var(--text-muted);
-            font-size: 0.9rem;
-            margin-bottom: 30px;
+        .page-header p { color: var(--text-muted); margin-top: 0.5rem; }
+        .glass-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.05) 100%);
+            backdrop-filter: blur(16px) saturate(180%);
+            -webkit-backdrop-filter: blur(16px) saturate(180%);
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            box-shadow: var(--glass-shadow);
+            padding: 2.5rem;
         }
+        .intro { font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 1rem; }
+        .toc { margin: 1.5rem 0 0.5rem; padding: 1.25rem 1.5rem; border-radius: 16px; background: rgba(0, 0, 0, 0.2); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .toc strong { font-family: var(--font-display); }
+        .toc ol { margin: 0.5rem 0 0 1.25rem; columns: 2; column-gap: 2rem; }
+        .toc li { margin: 0.15rem 0; break-inside: avoid; }
+        h2 { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin: 2.5rem 0 0.75rem; padding-top: 1.5rem; border-top: 1px solid rgba(255, 255, 255, 0.12); scroll-margin-top: 6rem; }
+        h3 { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; margin: 1.5rem 0 0.5rem; color: var(--text-primary); }
+        p { color: var(--text-secondary); margin: 0.5rem 0; }
+        ul { margin: 0.5rem 0 0.75rem 1.4rem; color: var(--text-secondary); }
+        li { margin: 0.35rem 0; }
+        li strong, p strong { color: var(--text-primary); font-weight: 600; }
+        .note { margin: 1rem 0; padding: 1rem 1.25rem; border-radius: 16px; background: rgba(255, 90, 108, 0.1); border: 1px solid rgba(255, 90, 108, 0.3); }
+        .note p { margin: 0; }
+        footer { text-align: center; padding: 0 1.5rem 3rem; color: var(--text-muted); font-size: 0.9rem; }
+        footer nav { display: flex; justify-content: center; gap: 1.5rem; margin-bottom: 0.75rem; flex-wrap: wrap; }
+        footer a { color: var(--text-secondary); }
 
-        h2 {
-            color: var(--text-primary);
-            margin-top: 36px;
-            margin-bottom: 16px;
-            font-size: 1.4rem;
-            font-weight: 600;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        h2 i {
-            color: var(--brand-coral);
-        }
-
-        h3 {
-            color: var(--text-secondary);
-            margin-top: 24px;
-            margin-bottom: 12px;
-            font-size: 1.15rem;
-            font-weight: 600;
-        }
-
-        h4 {
-            color: var(--text-secondary);
-            margin-top: 20px;
-            margin-bottom: 10px;
-            font-size: 1rem;
-            font-weight: 600;
-        }
-
-        p {
-            color: var(--text-secondary);
-            margin-bottom: 16px;
-            font-size: 1rem;
-        }
-
-        ul {
-            color: var(--text-secondary);
-            margin-bottom: 16px;
-            padding-left: 24px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        li ul {
-            margin-top: 8px;
-            margin-bottom: 0;
-        }
-
-        a {
-            color: var(--brand-coral);
-            text-decoration: none;
-            transition: opacity 0.2s;
-        }
-
-        a:hover {
-            opacity: 0.8;
-        }
-
-        strong {
-            color: var(--text-primary);
-            font-weight: 600;
-        }
-
-        em {
-            font-style: italic;
-            color: var(--brand-coral);
-        }
-
-        code {
-            background: var(--glass-bg-strong);
-            padding: 2px 8px;
-            border-radius: 6px;
-            font-size: 0.9em;
-            color: var(--text-primary);
-        }
-
-        .highlight-box {
-            background: linear-gradient(135deg, rgba(255, 90, 108, 0.1), rgba(255, 0, 128, 0.05));
-            border-radius: 16px;
-            padding: 20px 24px;
-            margin-bottom: 24px;
-            border: 1px solid rgba(255, 90, 108, 0.3);
-        }
-
-        .highlight-box p:last-child {
-            margin-bottom: 0;
-        }
-
-        .highlight-box ul {
-            margin-bottom: 0;
-        }
-
-        .nav-footer {
-            text-align: center;
-            margin-top: 40px;
-            padding-top: 24px;
-            border-top: 1px solid var(--glass-border);
-        }
-
-        .nav-footer a {
-            margin: 0 12px;
-            font-size: 0.9rem;
-            color: var(--text-secondary);
-        }
-
-        .nav-footer a:hover {
-            color: var(--brand-coral);
-        }
-
-        .footer {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            margin-top: 30px;
-            text-align: center;
+        @media (max-width: 760px) {
+            .navbar { padding: 0.75rem; }
+            .navbar-inner { gap: 0.75rem; padding: 0.5rem 0.75rem; }
+            .nav-brand span { display: none; }
+            .nav-links { gap: 0.15rem; }
+            .nav-links a { padding: 0.4rem 0.6rem; font-size: 0.85rem; }
+            .nav-links a.hide-mobile { display: none; }
+            .glass-card { padding: 1.5rem; }
+            .toc ol { columns: 1; }
         }
     </style>
 </head>
 <body>
-    <div class="back-link">
-        <a href="https://805streetfoods.com">
-            <i class="ph ph-arrow-left"></i>
-            Back to 805StreetFoods
-        </a>
-    </div>
-    <div class="container">
-        <a href="https://805streetfoods.com" class="logo-link">
-            <img src="https://805streetfoods.com/logo.png" alt="805StreetFoods" class="logo">
-        </a>
-        <h1>Privacy Policy</h1>
-        <p class="last-updated">Last Updated: November 6, 2026</p>
+    <header class="navbar">
+        <div class="navbar-inner">
+            <a href="https://805streetfoods.com" class="nav-brand">
+                <img src="https://805streetfoods.com/logo.png" alt="805StreetFoods" class="nav-logo">
+                <span>805StreetFoods</span>
+            </a>
+            <nav class="nav-links">
+                <a href="https://805streetfoods.com/events.html" class="hide-mobile">Events</a>
+                <a href="https://805streetfoods.com/venues.html" class="hide-mobile">Venues</a>
+                <a href="https://support.805streetfoods.com">Support</a>
+                <a href="https://apps.apple.com/us/app/805streetfoods/id6753191474" class="btn-primary">Get the App</a>
+            </nav>
+        </div>
+    </header>
 
-        <div class="highlight-box">
-            <p>
-                This Privacy Policy explains how <strong>805StreetFoods</strong> ("we", "us", or "our") collects, uses,
-                and protects your information when you use the 805StreetFoods mobile application, website, and
-                related services (collectively, the "Services").
-            </p>
+    <main>
+        <div class="page-header">
+            <h1>Privacy Policy</h1>
+            <p>Last Updated: December 15, 2026</p>
         </div>
 
-        <h2><i class="ph-duotone ph-database"></i> 1. Information We Collect</h2>
-
-        <h3>1.1 Account & Profile Information</h3>
-        <p>When you create or use an account with the Services, we may collect:</p>
-        <ul>
-            <li><strong>Authentication details:</strong> Email address and a unique user identifier provided via
-                Firebase Authentication when you sign in with:
-                <ul>
-                    <li><strong>Sign in with Apple</strong></li>
-                    <li><strong>Sign in with Google</strong></li>
-                    <li><strong>Email and password</strong> (admin-created accounts only — see Account Access Policy below)</li>
-                </ul>
-            </li>
-            <li><strong>Profile data:</strong> First and last name (if provided), display name, role
-                (for example: user, vendor, venue, admin), and basic account preferences.</li>
-            <li><strong>Vendor/venue links:</strong> For users with vendor or venue access, references to the
-                truck(s) or venue(s) you manage.</li>
-        </ul>
-
-        <h4>Account Access Policy</h4>
-        <div class="highlight-box">
-            <p>
-                <strong>805StreetFoods uses OAuth-only authentication</strong> to protect your account security.
-                This means:
+        <article class="glass-card">
+            <p class="intro">
+                This Privacy Policy explains how 805StreetFoods ("we", "us", or "our") collects, uses, and protects
+                your information when you use the 805StreetFoods app for iPhone and Android, the 805streetfoods.com
+                website, truck websites we host, the vendor portal, and related services (together, the "Services").
             </p>
+
+            <div class="toc">
+                <strong>Contents</strong>
+                <ol>
+                    <li><a href="#collect">Information We Collect</a></li>
+                    <li><a href="#use">How We Use Your Information</a></li>
+                    <li><a href="#legal">Legal Bases</a></li>
+                    <li><a href="#third-party">Third-Party Services</a></li>
+                    <li><a href="#sharing">Data Sharing &amp; Transfers</a></li>
+                    <li><a href="#retention">Data Retention</a></li>
+                    <li><a href="#rights">Your Rights &amp; Choices</a></li>
+                    <li><a href="#delete">Deleting Your Account</a></li>
+                    <li><a href="#children">Children's Privacy</a></li>
+                    <li><a href="#security">Security</a></li>
+                    <li><a href="#device">Widgets, Links &amp; Websites</a></li>
+                    <li><a href="#changes">Changes to This Policy</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ol>
+            </div>
+
+            <h2 id="collect">1. Information We Collect</h2>
+
+            <h3>1.1 Account &amp; Profile Information</h3>
+            <p>You can browse trucks, venues, and events without an account. When you sign in, we collect:</p>
             <ul>
-                <li><strong>Primary sign-in methods:</strong> Sign in with Apple or Sign in with Google</li>
-                <li><strong>No self-service password accounts:</strong> Users cannot create email/password accounts themselves</li>
-                <li><strong>Admin-created accounts only:</strong> If you prefer not to use Apple or Google sign-in,
-                    contact us at <a href="mailto:admin@805streetfoods.com">admin@805streetfoods.com</a> and we can
-                    manually create an email/password account for you</li>
-                <li><strong>No password storage or reset:</strong> We do not store passwords or offer password reset
-                    functionality for OAuth accounts. This eliminates common attack vectors like password reset exploits
-                    and credential stuffing</li>
-                <li><strong>Enhanced security:</strong> OAuth providers (Apple, Google) handle authentication with
-                    industry-leading security practices, two-factor authentication, and breach monitoring</li>
+                <li><strong>Sign-in details:</strong> Your email address and a unique user ID from Firebase Authentication. You can sign in with Apple (iPhone), with Google (iPhone and Android), or with an email and password account that we create for you on request.</li>
+                <li><strong>Profile:</strong> Your name (if you give one), display name, role (for example customer, vendor, venue, or admin), and app preferences such as notification settings.</li>
+                <li><strong>Businesses you manage:</strong> If you run a truck, maker, or venue page, which pages your account can edit.</li>
             </ul>
-        </div>
+            <div class="note">
+                <p><strong>About passwords:</strong> You can't create a password account yourself. Apple and Google handle sign-in for most people, so we don't store passwords for those accounts and don't offer password resets. If you'd rather not use Apple or Google, email <a href="mailto:admin@805streetfoods.com">admin@805streetfoods.com</a> and we'll set up an email and password account for you.</p>
+            </div>
 
-        <h3>1.2 Usage & Analytics Data</h3>
-        <p>We use Firebase and related tools to understand how the Services are used and to improve stability and performance. This may include:</p>
-        <ul>
-            <li><strong>Analytics events:</strong> Screens viewed, buttons tapped, features used, and basic
-                engagement data (for example, favorite toggles, check-ins, ratings submitted).</li>
-            <li><strong>Performance data:</strong> App startup times, network request performance, and other
-                technical metrics.</li>
-            <li><strong>Crash reports:</strong> Error details and stack traces when the app crashes or encounters
-                critical errors.</li>
-            <li><strong>Device information:</strong> Device model, operating system version, app version, and
-                language/region settings.</li>
-        </ul>
+            <h3>1.2 Your Activity in the App</h3>
+            <p>Depending on what you use, we store:</p>
+            <ul>
+                <li><strong>Favorites:</strong> Trucks, venues, venue events, and menu items you save, and trucks whose alerts you mute.</li>
+                <li><strong>Check-ins and your passport:</strong> Where and when you checked in (truck, venue, event, time), whether your location was verified, and the badges, stamps, streaks, and visit stats that come from your check-ins.</li>
+                <li><strong>Best of the 805 votes:</strong> Your votes in each voting period. Public standings show totals only, never who voted.</li>
+                <li><strong>"Going":</strong> Events you mark as going. Other people see only the total count.</li>
+                <li><strong>Ratings and notes:</strong> Star ratings and any notes you write about trucks or venues. Notes may be reviewed before they appear.</li>
+                <li><strong>Orders:</strong> If you order ahead from a truck that takes online orders, the name you give for pickup, the items, and the total. Payment happens through the truck's Square checkout. We never see or store your card details.</li>
+                <li><strong>Catering inquiries:</strong> If you ask a truck about catering, the name, email, phone number (optional), event date, guest count, and message you enter. We send these to that truck's owner by push notification and email so they can reply to you.</li>
+                <li><strong>Reports and suggestions:</strong> Issue reports (for example a wrong time or location) and trucks you suggest we add.</li>
+                <li><strong>Shared recaps:</strong> If you share a year recap or passport card, the summary you chose to share.</li>
+            </ul>
 
-        <h3>1.3 User-Generated Content & Activity</h3>
-        <p>Depending on how you use the Services, we may process:</p>
-        <ul>
-            <li><strong>Favorites:</strong> Food trucks and venues you mark as favorites or follow.</li>
-            <li><strong>Check-ins:</strong> Records that you checked in at a particular event, along with metadata
-                like the truck, venue, and time.</li>
-            <li><strong>Badges & achievements:</strong> Which badges you have unlocked and related stats (such as
-                visit counts, streaks, and unique trucks visited).</li>
-            <li><strong>Ratings and notes:</strong> Star ratings and, if enabled, written notes or reviews you
-                submit about trucks or venues. These may go through a moderation process.</li>
-            <li><strong>Vendor & venue content:</strong> If you are a vendor or venue, information about your
-                truck or venue, including schedules, events, links, dietary tags, and descriptive text.</li>
-            <li><strong>Images:</strong> For vendors and admins, truck logos, banners, and food or venue photos
-                that you upload, which are stored in Firebase Storage.</li>
-        </ul>
+            <h3>1.3 Vendor, Venue &amp; Business Owner Information</h3>
+            <ul>
+                <li><strong>Business content:</strong> Names, descriptions, schedules, events, menus, links, dietary tags, logos, banners, and photos you add. This content is public in the app and on our websites.</li>
+                <li><strong>Schedule images:</strong> If you upload a picture of your schedule or event flyer, we use Google's Gemini AI service to read the dates, times, and places from it. These images contain business schedules, not customer information.</li>
+                <li><strong>Subscriptions:</strong> Your plan (Free, Basic, Pro, or Pro+), where it came from (web purchase or complimentary), expiration dates, and featured placement dates. Payments happen on our vendor website through Stripe. We never store card numbers.</li>
+                <li><strong>Square connection:</strong> If you connect Square for online ordering, we store the access tokens Square gives us so we can read your catalog and send orders to you.</li>
+                <li><strong>Business page requests:</strong> When you ask to set up or claim a business page, we collect your business name, what you make or sell, a short description, business types, dietary tags, an optional note, and the business's Instagram handle. We read that Instagram account's public profile (name, bio, follower count, profile picture, and recent public posts) through a service called Apify. We never log in to your Instagram account or ask for its password. The logo, banner, and photos you pick are saved with your request. To confirm the business is yours, you send a 6-digit code to our Instagram account in a direct message. A person reviews every request.</li>
+                <li><strong>Custom domains:</strong> If you request a custom website domain, the domain and the details you send with the request.</li>
+            </ul>
 
-        <h3>1.4 Location & Permissions</h3>
-        <p>
-            The Services may request access to certain device permissions. You can control these in your device
-            settings at any time.
-        </p>
+            <h3>1.4 Location</h3>
+            <p>Location is optional. You can use the app without it.</p>
+            <ul>
+                <li><strong>Check-ins:</strong> When you check in, the app compares your location with the event's location on your device. A check-in is verified when you're within a quarter mile with precise location, or within 1 mile with approximate location.</li>
+                <li><strong>Distances and sorting:</strong> If you allow location, the app shows how far trucks and venues are and can sort by distance. This happens on your device.</li>
+                <li><strong>What we store:</strong> Only whether the check-in was verified (yes or no) and the check-in details above. We don't store your GPS coordinates or keep a location history.</li>
+            </ul>
 
-        <h4>Location (Optional, Check-Ins Only)</h4>
-        <p>
-            When you attempt to check in to an event, we may request access to your device's location to verify
-            that you are within 2 miles of the event.
-        </p>
-        <ul>
-            <li><strong>We do not store your GPS coordinates.</strong> Location is used only momentarily on your
-                device to verify distance.</li>
-            <li>Our systems store a <strong>boolean result</strong> (for example, <em>locationVerified = true/false</em>)
-                and related check-in metadata, not your precise location history.</li>
-            <li>You can use the app without granting location access, but certain check-in and badge features may
-                not work as intended.</li>
-        </ul>
+            <h3>1.5 Device Permissions</h3>
+            <p>The app asks before using any of these, and you can change them in your device settings at any time.</p>
+            <ul>
+                <li><strong>Notifications:</strong> Alerts about trucks and venues you follow, schedule changes and cancellations, check-in reminders, badges, Best of the 805, and, for business owners, new orders and catering inquiries. To send them, we store a push token for your device.</li>
+                <li><strong>Camera (Android):</strong> Used only to scan a truck's check-in QR code. The camera image is read on your device and isn't saved or uploaded. On iPhone, you scan check-in codes with the regular Camera app.</li>
+                <li><strong>Photos:</strong> Only when you choose images to upload, such as a logo, banner, menu photo, or business page photo. The app gets only the images you pick.</li>
+                <li><strong>Calendar (iPhone):</strong> Only when you add an event to your calendar. The app adds the event you chose and doesn't read your other events.</li>
+            </ul>
 
-        <h4>Calendar (Optional)</h4>
-        <p>
-            If you choose to add an event to your device's calendar, the app will request permission to write
-            events. We:
-        </p>
-        <ul>
-            <li>Only create events that you explicitly choose to add.</li>
-            <li>Do not read your existing calendar events.</li>
-        </ul>
+            <h3>1.6 Usage, Diagnostics &amp; Device Data</h3>
+            <p>We use Firebase to understand how the Services are used and to fix problems:</p>
+            <ul>
+                <li><strong>Analytics:</strong> Screens viewed and features used (for example favoriting, checking in, rating).</li>
+                <li><strong>Crash reports and performance:</strong> Error details when the app crashes, plus app start and network timing.</li>
+                <li><strong>Device details:</strong> Device model, operating system and version, app version, and language and region.</li>
+                <li><strong>App integrity:</strong> Firebase App Check confirms requests come from the real app, using Apple App Attest on iPhone and Google Play Integrity on Android.</li>
+            </ul>
+            <p>We don't use advertising IDs, and we don't show ads or track you across other companies' apps or websites.</p>
 
-        <h4>Photos (Business Owners, Vendors & Admins Only)</h4>
-        <p>
-            If you upload logos, banners, or food photos, or choose photos while setting up a business page, we
-            request access to your photo library. The app only accesses and uploads the images you select.
-        </p>
+            <h2 id="use">2. How We Use Your Information</h2>
+            <ul>
+                <li><strong>Running the Services:</strong> Signing you in and showing your favorites, check-ins, passport, badges, votes, and orders.</li>
+                <li><strong>Core features:</strong> Truck, venue, and event listings, maps, distances, weather, schedules, and Best of the 805 standings.</li>
+                <li><strong>Notifications:</strong> Sending the alerts you turned on.</li>
+                <li><strong>Connecting you with businesses:</strong> Delivering your orders and catering inquiries to the truck you chose.</li>
+                <li><strong>Business tools:</strong> Letting vendors and venues manage their pages, schedules, photos, orders, and insights.</li>
+                <li><strong>Business page requests:</strong> Reviewing requests, confirming the requester runs the business, and building the page.</li>
+                <li><strong>Improving the app:</strong> Finding bugs and seeing which features people use.</li>
+                <li><strong>Safety and fairness:</strong> Preventing fake check-ins, vote stuffing, spam, and abuse.</li>
+                <li><strong>Legal reasons:</strong> Meeting legal obligations and answering lawful requests.</li>
+            </ul>
 
-        <h4>Push Notifications (Optional)</h4>
-        <p>
-            With your permission, we use push notifications to alert you about:
-        </p>
-        <ul>
-            <li>Events for trucks or venues you've favorited</li>
-            <li>Event status changes (for example, cancellations or early closures)</li>
-            <li>Badge unlocks, reminders, and app updates</li>
-        </ul>
-        <p>You can manage notification preferences both at the system level (iOS Settings) and, where available, inside the app.</p>
+            <h2 id="legal">3. Legal Bases (Where Applicable)</h2>
+            <p>Where laws like the GDPR apply, we rely on:</p>
+            <ul>
+                <li><strong>Contract:</strong> To provide what you asked for, such as your account, favorites, check-ins, orders, and inquiries.</li>
+                <li><strong>Legitimate interests:</strong> Analytics, improving the Services, and security, when your rights don't outweigh them.</li>
+                <li><strong>Consent:</strong> Notifications, location, camera, photos, and calendar. You can withdraw consent in your device settings at any time.</li>
+            </ul>
 
-        <h3>1.5 Subscription & Entitlement Data (Vendors)</h3>
-        <p>
-            For vendors and venues using subscription features, we may store:
-        </p>
-        <ul>
-            <li><strong>Subscription tier:</strong> For example, none/free, Basic, or Pro.</li>
-            <li><strong>Subscription source:</strong> For example, web-based purchase or complimentary access.</li>
-            <li><strong>Expiration information:</strong> Dates used to determine when access should be renewed or
-                expire.</li>
-            <li><strong>Featured placement:</strong> Flags that indicate whether a truck has purchased boosted
-                visibility and until when.</li>
-        </ul>
-        <p>
-            <strong>Payment processing does not happen inside the app.</strong> Vendor payments are handled on our
-            external website and by third-party payment processors. We do not collect or store credit card
-            information in the mobile app.
-        </p>
+            <h2 id="third-party">4. Third-Party Services</h2>
+            <p>We use these providers to run the Services. Each has its own privacy policy.</p>
+            <ul>
+                <li><strong>Google Firebase:</strong> Sign-in, database, file storage, Cloud Functions, Analytics, Crashlytics, Performance Monitoring, Cloud Messaging (push notifications), and App Check.</li>
+                <li><strong>Apple:</strong> Sign in with Apple, push notifications, MapKit, WeatherKit, and App Attest (iPhone).</li>
+                <li><strong>Google:</strong> Sign in with Google, Google Maps on Android, address lookup for business locations, and Play Integrity (Android).</li>
+                <li><strong>Google Gemini:</strong> Reads schedule and event images that businesses upload.</li>
+                <li><strong>National Weather Service (Android):</strong> Weather forecasts for event locations. We send the event's location, not yours.</li>
+                <li><strong>Square:</strong> Online ordering and payment for trucks that use it. Square handles your payment under its own privacy policy.</li>
+                <li><strong>Stripe:</strong> Vendor subscription payments on our vendor website.</li>
+                <li><strong>Apify:</strong> Reads public Instagram profile information during business page setup.</li>
+                <li><strong>Cloudflare:</strong> Hosts and protects our websites and truck websites.</li>
+                <li><strong>Zoho Mail:</strong> Sends our emails, such as catering inquiries to truck owners, and receives email sent to us.</li>
+            </ul>
 
-        <h3>1.6 Business Owner Setup</h3>
-        <p>
-            If you ask to set up or claim a business page (a food truck, maker, stand, or similar business), we
-            collect the information you give us in the request:
-        </p>
-        <ul>
-            <li><strong>Request details:</strong> Your business name, what you make or sell, a short description,
-                business types, dietary tags, an optional note, and the Instagram handle of the business.</li>
-            <li><strong>Public Instagram profile:</strong> To help you set up your page, we look up the public
-                profile of the Instagram account you give us: its name, bio, follower count, profile picture, and
-                recent public posts. We use a third-party service (Apify) to read this public information. We do
-                not log in to your Instagram account, connect to it, or ask for your Instagram password.</li>
-            <li><strong>Photos you choose:</strong> The logo, banner, and photos you pick and frame, whether from
-                your public Instagram or your photo library, are stored with your request so we can review it.</li>
-            <li><strong>Verification:</strong> A 6-digit code we give you, which you send to our Instagram account
-                in a direct message so we can confirm the business is yours.</li>
-        </ul>
-        <p>
-            Every request is reviewed by a person. If your request is approved, the details and photos you chose
-            become part of your public business page, which you can edit later. If your request is declined, or no
-            decision is made within 30 days, the photos and Instagram details saved with it are deleted.
-        </p>
+            <h2 id="sharing">5. Data Sharing &amp; Transfers</h2>
+            <p><strong>We do not sell or rent your personal information.</strong> We share information only:</p>
+            <ul>
+                <li>With the providers above, so they can run parts of the Services for us.</li>
+                <li>With a business when you choose to contact it, such as an order or catering inquiry sent to that truck.</li>
+                <li>Publicly, when it's meant to be public: business pages, ratings and notes that pass review, and totals like vote standings and "Going" counts.</li>
+                <li>When the law requires it, or to protect the rights, property, or safety of our users, the public, or us.</li>
+            </ul>
+            <p>Our providers may process data in the United States or other countries, under their own security and privacy protections.</p>
 
-        <h2><i class="ph-duotone ph-gear"></i> 2. How We Use Your Information</h2>
-        <p>We use the information we collect for purposes such as:</p>
-        <ul>
-            <li><strong>Providing and maintaining the Services:</strong>
-                Authenticating you, loading your favorites, check-ins, badges, and event data.</li>
-            <li><strong>Operating core features:</strong>
-                Showing truck and venue information, event schedules, maps, and personalized recommendations.</li>
-            <li><strong>Notifications:</strong>
-                Sending you alerts you've requested or enabled, such as reminders for favorited trucks or status changes.</li>
-            <li><strong>Vendor tools:</strong>
-                Allowing vendors and venues to manage schedules, profiles, photos, and analytics for their trucks and locations.</li>
-            <li><strong>Business page requests:</strong>
-                Reviewing requests to set up or claim a business page, confirming the requester runs the business, and
-                building the page from the details and photos they chose.</li>
-            <li><strong>Analytics and improvement:</strong>
-                Understanding which features are used, fixing bugs, and improving performance and reliability.</li>
-            <li><strong>Security and abuse prevention:</strong>
-                Detecting suspicious activity, misuse of check-ins, or attempts to circumvent our systems.</li>
-            <li><strong>Legal and compliance:</strong>
-                Meeting our legal obligations and responding to lawful requests from authorities when required.</li>
-        </ul>
+            <h2 id="retention">6. Data Retention</h2>
+            <ul>
+                <li><strong>Account and activity:</strong> Kept while your account exists. When you delete your account, it's removed as described in <a href="#delete">Deleting Your Account</a>.</li>
+                <li><strong>Business content:</strong> Kept while the page is active, or until the business or we remove it.</li>
+                <li><strong>Business page requests:</strong> Photos and Instagram details saved with a request are deleted when the request is declined or after 30 days without a decision. When a request is approved, the chosen photos move to the public page and the request copies are deleted. We keep a short record (business name, status, and dates).</li>
+                <li><strong>Orders and catering inquiries:</strong> Kept so you and the business can see them, until you delete your account or the business removes them.</li>
+                <li><strong>Analytics and crash reports:</strong> Kept for the periods Firebase sets, mostly in aggregate.</li>
+            </ul>
 
-        <h2><i class="ph-duotone ph-scales"></i> 3. Legal Bases (Where Applicable)</h2>
-        <p>
-            Where data protection laws (such as the GDPR in the European Union or UK) apply, we rely on the following legal bases:
-        </p>
-        <ul>
-            <li><strong>Contract:</strong> Processing necessary to provide the Services you request (for example,
-                creating an account, saving favorites and check-ins).</li>
-            <li><strong>Legitimate interests:</strong> For analytics, service improvement, and security, provided
-                these are not overridden by your rights and interests.</li>
-            <li><strong>Consent:</strong> For optional features like push notifications, location access, and
-                calendar access. You can withdraw consent at any time via settings.</li>
-        </ul>
+            <h2 id="rights">7. Your Rights &amp; Choices</h2>
+            <p>Depending on where you live, you may have the right to:</p>
+            <ul>
+                <li><strong>Access</strong> a copy of the personal information we hold about you.</li>
+                <li><strong>Correct</strong> information that's wrong or incomplete.</li>
+                <li><strong>Delete</strong> your information (see the next section).</li>
+                <li><strong>Limit or object</strong> to some uses, such as analytics.</li>
+                <li><strong>Get a portable copy</strong> of some data in a common format.</li>
+            </ul>
+            <p>To make a request, email <a href="mailto:admin@805streetfoods.com">admin@805streetfoods.com</a>. We may need to confirm it's you first. You can also change permissions in your device settings, edit your profile in the app, turn off a truck's alerts, unfavorite, or undo "Going" at any time.</p>
 
-        <h2><i class="ph-duotone ph-plugs-connected"></i> 4. Third-Party Services</h2>
-        <p>We rely on trusted third-party services to operate the app:</p>
-        <ul>
-            <li><strong>Google Firebase:</strong> Authentication, Firestore database, Cloud Storage, Analytics,
-                Crashlytics, Performance Monitoring, and Cloud Messaging.</li>
-            <li><strong>Apple:</strong> Sign in with Apple, Apple Push Notification service (APNs), MapKit,
-                WeatherKit, and other platform services.</li>
-            <li><strong>Google Sign-In:</strong> Additional authentication option.</li>
-            <li><strong>Apify (Business Owner Setup Only):</strong> Used to read the public profile and recent
-                public posts of the Instagram account a business owner gives us during setup. Only public
-                information is read, and no Instagram login is used.</li>
-            <li><strong>Square (Vendors Only):</strong> Vendors with Pro subscriptions may connect their Square
-                accounts via OAuth to enable online ordering. We store OAuth tokens to access the vendor's Square
-                catalog and facilitate order processing. Square's own privacy policy governs their handling of
-                payment and transaction data. We do not access or store customer payment information.</li>
-            <li><strong>Payment processors (via vendor website):</strong>
-                When you subscribe as a vendor on our external website, payments are handled by third-party
-                processors under their own terms and privacy policies.</li>
-        </ul>
-        <p>These providers process your data on our behalf or as separate controllers, and each has its own privacy policy.</p>
+            <h2 id="delete">8. Deleting Your Account</h2>
+            <p>You can delete your account and its data at any time:</p>
+            <ul>
+                <li><strong>iPhone:</strong> You tab, then My Account, then Delete Account.</li>
+                <li><strong>Android:</strong> You tab, then Delete account.</li>
+                <li><strong>By email:</strong> Write to <a href="mailto:admin@805streetfoods.com?subject=Delete%20my%20805StreetFoods%20account">admin@805streetfoods.com</a> from the address you sign in with. We'll confirm by email when it's done.</li>
+            </ul>
+            <p>Deleting your account removes your sign-in, profile, favorites, check-ins, passport and badges, ratings, votes, orders, issue reports, and suggestions. We keep totals that can't be tied back to you (like vote standings and "Going" counts). Business pages you manage stay up for the business unless you ask us to remove them too. Full steps are on our <a href="https://support.805streetfoods.com/#delete">Support page</a>.</p>
 
-        <h2><i class="ph-duotone ph-share-network"></i> 5. Data Sharing & Transfers</h2>
-        <p>We do <strong>not</strong> sell your personal information.</p>
-        <p>We may share information:</p>
-        <ul>
-            <li>With service providers that help us operate the Services (for example, Firebase and payment processors).</li>
-            <li>When required by law, regulation, legal process, or government request.</li>
-            <li>When necessary to protect our rights, property, or the safety of users or the public.</li>
-            <li>With your consent or at your direction (for example, when you choose to navigate to an external site or share a link).</li>
-        </ul>
-        <p>
-            Our primary infrastructure currently operates in data centers that may be located outside your home
-            country. By using the Services, you understand that your data may be processed in these locations,
-            subject to appropriate protections and agreements between us and our service providers.
-        </p>
+            <h2 id="children">9. Children's Privacy</h2>
+            <p>The Services aren't meant for children under 13, and we don't knowingly collect personal information from them. If you think a child under 13 has given us personal information, contact us and we'll delete it.</p>
 
-        <h2><i class="ph-duotone ph-clock-countdown"></i> 6. Data Retention</h2>
-        <p>We retain information for as long as reasonably necessary to provide and improve the Services, or as required by law. In general:</p>
-        <ul>
-            <li><strong>Account data:</strong> Kept while your account is active. If your account becomes inactive
-                or you request deletion, we will take reasonable steps to remove or anonymize your data, subject to
-                legal and operational needs.</li>
-            <li><strong>Vendor content:</strong> Truck and venue data is retained as long as it is actively used or
-                managed in the system, or until removed by a vendor or admin.</li>
-            <li><strong>Business page requests:</strong> Photos and Instagram details saved with a request are deleted
-                when the request is declined or after 30 days without a decision. When a request is approved, the
-                chosen photos move to the public business page and the request copies are deleted. A short record of
-                the request (business name, status, and dates) is kept for our records.</li>
-            <li><strong>Check-ins, badges, and activity:</strong> Retained to power your history, stats, and
-                achievements unless and until you request deletion where feasible.</li>
-            <li><strong>Analytics and logs:</strong> Retained according to Firebase and platform defaults
-                (for example, analytics and crash reports are generally kept in aggregate form for a limited period).</li>
-        </ul>
+            <h2 id="security">10. Security</h2>
+            <p>We protect your information with encryption in transit (HTTPS/TLS), database security rules that limit who can read and change each record, App Check, and the security features of our providers. No system is perfectly secure, so we can't guarantee absolute security.</p>
 
-        <h2><i class="ph-duotone ph-user-check"></i> 7. Your Rights & Choices</h2>
-        <p>Depending on your location, you may have rights regarding your personal information, such as:</p>
-        <ul>
-            <li><strong>Access:</strong> Request a copy of the personal information we hold about you.</li>
-            <li><strong>Correction:</strong> Ask us to correct inaccurate or incomplete information.</li>
-            <li><strong>Deletion:</strong> Request that we delete certain personal information, subject to legal
-                and operational requirements.</li>
-            <li><strong>Restriction or objection:</strong> Request that we limit certain processing or object to
-                certain uses, such as analytics, where applicable.</li>
-            <li><strong>Portability (where applicable):</strong> Ask for a copy of certain data in a structured,
-                commonly used, machine-readable format.</li>
-        </ul>
-        <p>
-            To exercise any of these rights or to make a privacy-related request, please contact us at
-            <a href="mailto:admin@805streetfoods.com">admin@805streetfoods.com</a>. We may need to verify your
-            identity before completing your request.
-        </p>
-        <p>You also have the following controls:</p>
-        <ul>
-            <li>Manage permissions (location, notifications, calendar, photos) in your device settings.</li>
-            <li>Update certain profile information directly in the app, where available.</li>
-            <li>Disable push notifications at any time via your device's settings.</li>
-        </ul>
+            <h2 id="device">11. Widgets, Links &amp; Websites</h2>
+            <h3>Widgets</h3>
+            <p>The iPhone home screen widget gets its data from the app on your device. Using the widget doesn't send extra data to us.</p>
+            <h3>Links into the app</h3>
+            <p>Links like https://805streetfoods.com/truck/... can open the app to a specific truck, venue, or event. Opening a link doesn't add personal data to your profile.</p>
+            <h3>Our websites</h3>
+            <p>805streetfoods.com and truck websites show the same public listings as the app. Signing in on the website uses the same account and the same data described here.</p>
+            <h3>Other websites</h3>
+            <p>The Services link to other sites, such as truck menus, Instagram, and Square checkout. Their own terms and privacy policies apply there.</p>
 
-        <h2><i class="ph-duotone ph-baby"></i> 8. Children's Privacy</h2>
-        <p>
-            The Services are not directed to children under the age of 13, and we do not knowingly collect personal
-            information from children under 13. If you believe that a child under 13 has provided us with personal
-            information, please contact us, and we will take steps to remove such information.
-        </p>
+            <h2 id="changes">12. Changes to This Policy</h2>
+            <p>We may update this policy. When we make important changes, we'll update the "Last Updated" date above and may also let you know in the app or by email. If you keep using the Services after a change, the updated policy applies.</p>
 
-        <h2><i class="ph-duotone ph-shield-check"></i> 9. Security</h2>
-        <p>
-            We use reasonable technical and organizational measures to help protect your information, including
-            encryption in transit (HTTPS/TLS) and security features provided by our service providers (such as
-            Firebase). However, no system can be completely secure, and we cannot guarantee absolute security.
-        </p>
+            <h2 id="contact">13. Contact Us</h2>
+            <p>Questions about this policy or your data? Email <a href="mailto:admin@805streetfoods.com">admin@805streetfoods.com</a>.</p>
+        </article>
+    </main>
 
-        <h2><i class="ph-duotone ph-link"></i> 10. Widgets, Deep Links & Website</h2>
-        <h3>Widgets</h3>
-        <p>
-            If you use the 805StreetFoods home screen widget, data is shared between the app and widget using
-            iOS App Groups, which store data locally on your device. No additional data is sent to our servers
-            solely because you use the widget.
-        </p>
-
-        <h3>Universal Links & Deep Links</h3>
-        <p>
-            When you open links such as <code>https://805streetfoods.com/...</code> or <code>streetfood://...</code>,
-            your device may open the app and navigate to a specific truck, venue, or event. These links primarily
-            route you to content and do not themselves add new personal data to your profile beyond normal app usage.
-        </p>
-
-        <h3>External Websites</h3>
-        <p>
-            The Services may link to external websites (for example, vendor subscription management or truck menus).
-            Your activity on those websites is governed by their own terms and privacy policies, not this Privacy Policy.
-        </p>
-
-        <h2><i class="ph-duotone ph-note-pencil"></i> 11. Changes to This Privacy Policy</h2>
-        <p>
-            We may update this Privacy Policy from time to time. If we make material changes, we will update the
-            "Last Updated" date at the top of this page and may provide additional notice within the app or by email.
-        </p>
-        <p>Your continued use of the Services after any changes take effect signifies your acceptance of the updated Privacy Policy.</p>
-
-        <h2><i class="ph-duotone ph-envelope"></i> 12. Contact Us</h2>
-        <p>
-            If you have questions about this Privacy Policy, our data practices, or would like to exercise your
-            privacy rights, you can contact us at:
-        </p>
-        <p>
-            Email: <a href="mailto:admin@805streetfoods.com">admin@805streetfoods.com</a>
-        </p>
-
-        <div class="nav-footer">
+    <footer>
+        <nav>
             <a href="https://805streetfoods.com">Home</a>
             <a href="https://support.805streetfoods.com">Support</a>
-        </div>
-
-        <p class="footer">
-            &copy; 2026 805StreetFoods<br>
-            Built locally with love in California's 805.
-        </p>
-    </div>
+            <a href="https://805streetfoods.com/terms.html">Terms of Service</a>
+        </nav>
+        <p>&copy; 2026 805StreetFoods. Built locally in California's 805.</p>
+    </footer>
 </body>
 </html>

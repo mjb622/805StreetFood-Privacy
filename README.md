@@ -10,7 +10,7 @@ The Privacy Policy can be viewed at:
 
 ## Last Updated
 
-November 6, 2026
+December 15, 2026
 
 ## Contact
 
